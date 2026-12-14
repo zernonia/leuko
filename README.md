@@ -73,3 +73,7 @@ The build is plain static files with relative paths, so `dist/` runs from any fo
 Leuko was built in a few days in December 2026 for the [OpenGame Game Jam #1](https://opengame.io/jam). The design, code and art were written with Claude, directed and playtested by [@zernonia](https://github.com/zernonia). The sound is from ElevenLabs. `HANDOVER.md` has the full story, including what went wrong along the way.
 
 Inspired by Brotato and The Binding of Isaac.
+
+## License
+
+[MIT](LICENSE)

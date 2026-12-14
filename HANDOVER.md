@@ -478,7 +478,7 @@ Chosen from five mock-ups. Rules of the style:
 ### Source on GitHub (14 Dec)
 
 - Public repository: https://github.com/zernonia/leuko, branch `main`. This folder is its working copy (`origin`). `node_modules`, `dist`, `dist-single`, `artifact` and `.opengame/` are ignored; `.opengame/project.json` holds a deploy key and must stay out.
-- No licence file yet, so the code is public to read but all rights are reserved until the owner picks one.
+- MIT licence since 14 Dec (`LICENSE`, copyright zernonia; `package.json` says the same).
 - The trailer is not in the repository (35 MB).
 
 ### Known gaps
