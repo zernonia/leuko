@@ -1,0 +1,64 @@
+{
+  "title": "Leuko",
+  "maker": "@zernonia",
+  "pitch": "You are one white blood cell. Raise a squad, evolve it, and clear the infection. Brotato's auto-fighting squad in Isaac-style rooms.",
+  "img": "/media/covers/new-f2dc90c2/1797070867729.png",
+  "playUrl": "https://opengame.io/g/5xybxhm89v",
+  "repoUrl": "",
+  "engine": "pixijs",
+  "genre": "Roguelike",
+  "hours": "",
+  "cost": "",
+  "aiShare": "mostly AI",
+  "lessons": "Map the theme onto a game that already works before writing code: every Brotato system had an immune-system counterpart in the first plan. Let a bot play whole runs after every balance change; it found the trivial late game and the impossible last boss early. Drawing all the art in code kept one style across seven areas with no asset pipeline.",
+  "steps": [
+    {
+      "step": "Plan first: the immune system as a Brotato run",
+      "tool": "Claude",
+      "prompt": "I want to build a roguelike shooting/melee game, that is based on human protection system, whitebloodcell and other character protect against virus/bacteria/influenza/cancer and etc. the game should style like protato, and most imoprtantly in the game is gameplay, levelup mutation, and learning about human health. before building let's draft the plan",
+      "issue": "The first plan was one arena with ten timed waves. It became a map of rooms per body area, each with one lymph node shop and a queen at the end. The planned inflammation meter and codex were left out."
+    },
+    {
+      "step": "Greybox in PixiJS and Vue, playtested by a bot",
+      "tool": "Claude",
+      "prompt": "",
+      "issue": "A headless browser bot plays full runs to catch crashes and judge balance. Once it learned to reroll in shops the deep areas were trivial, so shop prices climb faster there and the queens got more health."
+    },
+    {
+      "step": "Art direction: the Anatomy Plate, all drawn in code",
+      "tool": "Claude",
+      "prompt": "",
+      "issue": "No image files: cells, germs and rooms are drawn in code in a paper, ink and red palette, with serif labels on leader lines like an old anatomy atlas. Cards carried too many words, so the biology moved into tooltips."
+    },
+    {
+      "step": "Music and sound effects",
+      "tool": "ElevenLabs",
+      "prompt": "",
+      "issue": "Four music loops and 19 sound effects were generated with ElevenLabs, then trimmed and levelled with ffmpeg. The deep areas needed their own darker tracks to match the red zone."
+    },
+    {
+      "step": "Longer runs: seven areas, seven queens and a red zone",
+      "tool": "Claude",
+      "prompt": "In area 6, 7. I want the sound track to sounds more dangerous. also add in new enemy variants. and change the background to maybe red shade to match the music, and we dont need to keep increasing to timer for clearing rooms, 40s felt too long.",
+      "issue": "Upgrades maxed out too early in a long run. The fix was evolutions: a tier III cell with the right mutation turns into a new cell with a new way of fighting."
+    },
+    {
+      "step": "Evolutions, and the power creep they caused",
+      "tool": "Claude",
+      "prompt": "also I noticed the power level creep as user uses evolution, so we need harder enemy I guess, and I think there's bug with the shield on enemy not doing as it should",
+      "issue": "Evolved squads flattened everything. Germs now resist evolved cells a little, swarms are bigger and overlap, and some germs take a second form when killed. The shield bug was overflow damage being thrown away; it now carries through."
+    },
+    {
+      "step": "Final queens in three forms",
+      "tool": "Claude",
+      "prompt": "I want the severity 4 and 5 final bosses to be extremely tough, to pose certain level of difficulty",
+      "issue": "The first pass made the last queen of severity V impossible. Her health, toxin rays and escorts were eased until a test bot won that fight 8 times out of 8, losing 14 to 28 of its 31 health."
+    },
+    {
+      "step": "Shipping to the OpenGame jam",
+      "tool": "OpenGame CLI",
+      "prompt": "let's get this posted on opengamejam!",
+      "issue": "The listing kept an old genre over the manifest until a pull and a publish with the genre set by hand. The gallery's raw screenshots were later replaced with captioned plates."
+    }
+  ]
+}

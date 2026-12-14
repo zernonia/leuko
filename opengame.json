@@ -1,0 +1,53 @@
+{
+  "$schema": "https://opengame.io/schema/opengame.json",
+  "title": "Leuko",
+  "description": "You are a single white blood cell, and the body is losing. Fight room by room through the throat, lungs and bloodstream, then deeper into the heart, liver, kidney and brain. Your squad attacks on its own, so the game is where you stand and what you build: recruit neutrophils, macrophages, B cells and more in the lymph nodes, clone them up, pick a mutation each level, and evolve them into NET casters, giant cells and plasma cells. Every area has its own germs and currents, and a queen with her own way of fighting. Five severities, each one area longer than the last, and bone marrow upgrades that carry over between runs. Drawn as a vintage anatomy plate, with a note on the biology behind every cell and germ. Sound and music made with ElevenLabs.",
+  "tagline": "You are one white blood cell. Raise a squad, evolve it, and clear the infection.",
+  "genre": "rpg",
+  "kind": "game",
+  "build": {
+    "command": "npm run build",
+    "output": "dist"
+  },
+  "page": {
+    "gallery": [
+      {
+        "file": "media/plate-01-leuko.png",
+        "title": "Leuko",
+        "description": "A roguelike fought inside your own body. Inspired by Brotato (a squad that fights on its own) and The Binding of Isaac (a run cleared one room at a time)."
+      },
+      {
+        "file": "media/plate-02-squad.png",
+        "title": "Your squad fights. You pick the spot.",
+        "description": "Every cell you recruit attacks on its own. Your part is to move, dodge, and decide what the squad becomes."
+      },
+      {
+        "file": "media/plate-03-lymph-node.png",
+        "title": "Spend antigens in the lymph node",
+        "description": "Germs drop antigens. Each area has one lymph node where they buy new cells, clones up to tier III, and boosts for the whole squad."
+      },
+      {
+        "file": "media/plate-04-evolve.png",
+        "title": "Mutate, then evolve",
+        "description": "Pick one mutation each level. A tier III cell with the right one turns into something new: NET caster, Giant cell, Plasma cell, Killer cell, Degranulator, Effector T cell."
+      },
+      {
+        "file": "media/plate-05-areas.png",
+        "title": "Seven areas, each plays differently",
+        "description": "Throat, lungs, bloodstream, heart, liver, kidney, brain. The breath and the pulse push you around, each area has germs of its own, and the red zone begins in the liver."
+      },
+      {
+        "file": "media/plate-06-queens.png",
+        "title": "A queen ends every area",
+        "description": "Seven queens across five severities. Each severity adds an area, and at the top the last queens fight in three forms."
+      }
+    ]
+  },
+  "controls": [
+    "keyboard",
+    "mouse"
+  ],
+  "players": {
+    "mode": "single"
+  }
+}
