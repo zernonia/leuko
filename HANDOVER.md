@@ -475,6 +475,12 @@ Chosen from five mock-ups. Rules of the style:
 - The footage is staged: squads, areas and rooms are set up for the camera, the cell is steered by script, and its health is topped up so no shot ends in a death. Captions and the two cards are overlays added for the film, not part of the game.
 - Sound: the game's own `bgm-queen` throughout, plus a few of its effects at the cuts, levelled to about -15 LUFS. In-game shot and hit sounds are not in it. Nobody has listened to the mix; only its levels were measured.
 
+### Source on GitHub (14 Dec)
+
+- Public repository: https://github.com/zernonia/leuko, branch `main`. This folder is its working copy (`origin`). `node_modules`, `dist`, `dist-single`, `artifact` and `.opengame/` are ignored; `.opengame/project.json` holds a deploy key and must stay out.
+- No licence file yet, so the code is public to read but all rights are reserved until the owner picks one.
+- The trailer is not in the repository (35 MB).
+
 ### Known gaps
 
 - **Balance is bot-checked only.** The bot kites well and dodges bullets badly, so treat every number as a first guess. With every upgrade bought the bot wins severity V three times out of three, so the top end is probably too easy for a good player. Severity V with no upgrades is brutal in the first rooms.
